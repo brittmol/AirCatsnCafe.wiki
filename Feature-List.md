@@ -12,16 +12,17 @@
 * Logged in users can create, edit, and delete their own reviews
 * Users can view reviews on a listing
 
-## (BONUS FEATURE) Ratings
+# Bonus Features
+## 5-Star Ratings
 * Logged in users can add a rating (up to 5 stars)
 
-## (BONUS FEATURE) Search
+## Search
 * Users can search for listings by city, date, or host
 
-## (BONUS FEATURE) Google Map
+## Google Map
 * Users can view listing address on an interactive in-site google map api
 
-## (BONUS FEATURE) Saved listings
+## Saved listings
 * Logged in users can save listings to view at another time
 
 
