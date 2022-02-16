@@ -6,7 +6,7 @@
 * Error Handling: 
   * Checking if input boxes exist
   * Valid email  
-  * (for Login) Passwords must match 
+  * (for Signup) Passwords must match 
   * (for Signup) Passwords must be 6 characters or more
 
 ## Spots
